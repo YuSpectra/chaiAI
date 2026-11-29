@@ -91,7 +91,7 @@ window.NOTES = [
     "title": "想学点什么，却不知道学什么：先把问题缩小",
     "category": "读者来信",
     "excerpt": "想学却不知道学什么，往往不是没方向，而是问题问得太大；把问题缩小到眼前的一件事，路就出现了。",
-    "cover": "assets/img/note-08.jpg",
+    "cover": "assets/img/note-02.jpg",
     "tags": [
       "读者来信",
       "学习",

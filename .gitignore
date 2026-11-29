@@ -1,39 +1,13 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
+# 私密文档：诊断记录、ima 私人归档，绝不推送到公开仓库
+docs-private/
 
-node_modules
-dist
-dist-ssr
-*.local
+# 来信草稿：含来信内容，即使已脱敏也不进公开仓库
+tools/autoreply/drafts/*.json
 
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+# 本机运行脚本产生的临时凭据文件（如有人误存）
+*.cred
+mail-cred.txt
 
-# Sensitive files
-账号.txt
-api_books.json
-
-!public/workshop/**/dist
-!public/workshop/**/dist/**
-
-# local claude settings
-.claude/settings.local.json
-
-# cloudflare worker (secrets / build artifacts)
-worker/node_modules
-worker/.wrangler
-worker/.dev.vars
+# Python 编译缓存
+__pycache__/
+*.pyc
